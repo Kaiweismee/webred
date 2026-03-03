@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>註冊帳號 - 網紅潛力發掘</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/auth.css">
+</head>
+<body class="auth-body">
+
+    <div class="auth-container">
+        <div class="auth-logo">
+            <div class="custom-logo">
+                <div class="shape s1"></div>
+                <div class="shape s2"></div>
+            </div>
+            <span class="brand-title">網紅潛力發掘</span>
+        </div>
+
+        <div class="auth-header">
+            <h2>建立新帳號</h2>
+            <p>加入我們，開始發掘潛力網紅！</p>
+        </div>
+
+        <div id="error-box" class="error-message"></div>
+
+        <form class="auth-form" onsubmit="handleRegister(event)">
+            
+            <div class="input-group">
+                <input type="text" id="reg-username" class="auth-input" placeholder="使用者名稱 (暱稱)" required>
+                <i class="fa-regular fa-user input-icon"></i>
+            </div>
+
+            <div class="input-group">
+                <input type="email" id="reg-email" class="auth-input" placeholder="電子郵件地址" required>
+                <i class="fa-regular fa-envelope input-icon"></i>
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="reg-password" class="auth-input" placeholder="設定密碼 (至少 6 碼)" required minlength="6">
+                <i class="fa-solid fa-lock input-icon"></i>
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="reg-confirm-password" class="auth-input" placeholder="再次確認密碼" required minlength="6">
+                <i class="fa-solid fa-lock input-icon"></i>
+            </div>
+
+            <button type="submit" class="btn-auth-submit">註冊帳號</button>
+        </form>
+
+        <div class="auth-footer">
+            已經有帳號了？ <a href="login.html" class="auth-link">直接登入</a>
+        </div>
+    </div>
+
+    <script src="../js/auth.js"></script>
+</body>
+</html>

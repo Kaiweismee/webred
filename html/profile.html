@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>個人資料設定 - 網紅潛力發掘</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/profile.css">
+    <script src="js/auth.js"></script>
+    <script>checkAuth(); // 權限檢查</script>
+</head>
+<body>
+
+   <aside class="sidebar">
+       <div class="logo-section">
+           <div class="custom-logo">
+               <div class="shape s1"></div>
+               <div class="shape s2"></div>
+           </div>
+           <a href="../index.html" class="brand-title">網紅潛力發掘</a>
+       </div>
+       <nav class="side-menu">
+           <a href="../html/aisearch.html" class="menu-item"><i class="fa-solid fa-wand-sparkles"></i> AI 找網紅</a>
+           <a href="../html/history.html" class="menu-item"><i class="fa-solid fa-magnifying-glass-chart"></i> 歷史紀錄</a>
+           <a href="../html/fav.html" class="menu-item"><i class="fa-solid fa-handshake"></i> 我的最愛</a>
+       </nav>
+      
+   </aside>
+
+   <main class="container">
+       <header class="top-bar">
+           <div class="top-actions">
+             <div class="lang-select">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>繁體中文</span>
+                    <i class="fa-solid fa-chevron-down mini-arrow"></i>
+                </div>
+               <div class="user-menu-container">
+                    <div id="current-user-avatar" class="avatar"></div>
+                    <div class="user-dropdown">
+                        
+                        <a href="profile.html" class="dropdown-item">
+                            <i class="fa-regular fa-user"></i> 個人資料設定
+                        </a>
+                        <div class="dropdown-divider"></div>
+                        <a href="javascript:void(0)" onclick="handleLogout()" class="menu-item">
+    <i class="fa-solid fa-right-from-bracket" ></i> 登出系統
+    
+</a>
+                    </div>
+               </div>
+           </div>
+       </header>
+
+       <div class="profile-wrapper">
+           <h2 class="page-title">個人資料</h2>
+
+           <div class="profile-card">
+               <form id="profile-form" onsubmit="saveProfile(event)">
+                   
+                   <div class="form-section">
+                       <h4 class="form-label">連結社群帳號登入</h4>
+                       <div class="social-connect-row">
+                           <div class="social-item fb">
+                               <i class="fa-brands fa-facebook"></i>
+                               <span>Facebook</span>
+                               <span class="status unlinked">未綁定 | 設定綁定</span>
+                           </div>
+                           <div class="social-item google">
+                               <i class="fa-brands fa-google"></i>
+                               <span>Google</span>
+                               <span class="status linked"><i class="fa-solid fa-check"></i> 已綁定 | 解除綁定</span>
+                           </div>
+                       </div>
+                   </div>
+
+                   <div class="form-group">
+                       <label>信箱 ( 此信箱用於登入以及收取系統通知信 )</label>
+                       <div class="input-wrapper disabled">
+                           <input type="email" id="p-email"class="form-input" readonly>
+                           <span class="verified-badge">已驗證</span>
+                           <a href="#" class="change-link">更改信箱</a>
+                       </div>
+                   </div>
+
+                   <div class="form-group">
+                       <label class="required">用戶名稱</label>
+                       <input type="text" id="p-username" class="form-input" required>
+                   </div>
+
+                   <div class="form-group">
+                       <label class="required">聯絡電話</label>
+                       <input type="tel" id="p-phone" class="form-input" placeholder="+886">
+                   </div>
+
+                   <div class="form-group">
+                       <label>通訊軟體</label>
+                       <div class="input-group-row">
+                           <select class="form-select" style="width: 120px;">
+                               <option>LINE</option>
+                               <option>WhatsApp</option>
+                               <option>WeChat</option>
+                           </select>
+                           <input type="text" class="form-input" placeholder="請輸入 ID">
+                       </div>
+                       <a href="#" class="add-more-link"><i class="fa-solid fa-plus"></i> 新增通訊軟體帳號</a>
+                   </div>
+
+                   <div class="form-group">
+                       <label class="required">所在國家及地區</label>
+                       <select id="p-country" class="form-select">
+                           <option value="TW" selected>台灣 (Taiwan)</option>
+                           <option value="HK">香港 (Hong Kong)</option>
+                           <option value="JP">日本 (Japan)</option>
+                           <option value="US">美國 (United States)</option>
+                       </select>
+                   </div>
+
+                   <div class="form-group">
+                       <label class="required">公司名稱</label>
+                       <input type="text" id="p-company" class="form-input" placeholder="請輸入公司名稱">
+                   </div>
+
+                   <div class="form-group">
+                       <label class="required">職稱</label>
+                       <input type="text" id="p-jobtitle" class="form-input" placeholder="例如：行銷經理">
+                   </div>
+
+                   <div class="form-group">
+                       <label class="required">公司產業類別</label>
+                       <select id="p-industry" class="form-select">
+                           <option value="">請選擇產業類別</option>
+                           <option value="software">資訊軟體業</option>
+                           <option value="marketing">廣告行銷業</option>
+                           <option value="ecommerce">電子商務</option>
+                           <option value="manufacturing">傳統製造業</option>
+                       </select>
+                   </div>
+
+                   <div class="form-group">
+                       <label>公司電話</label>
+                       <input type="tel" id="p-company-phone" class="form-input">
+                   </div>
+
+                   <div class="form-group">
+                       <label>公司地址</label>
+                       <input type="text" id="p-address" class="form-input">
+                   </div>
+
+                   <div class="form-footer">
+                       <button type="submit" class="btn-save">儲存變更</button>
+                   </div>
+
+               </form>
+           </div>
+       </div>
+   </main>
+
+   <script src="../js/profile.js"></script>
+   <script>
+        checkAuth(); 
+    </script>
+</body>
+</html>

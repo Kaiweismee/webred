@@ -1,0 +1,108 @@
+.history-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding-bottom: 50px;
+        }
+
+        .history-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .btn-clear-history {
+            color: #64748b; background: white; border: 1px solid #cbd5e1;
+            padding: 8px 16px; border-radius: 8px; cursor: pointer; font-size: 14px;
+            display: flex; align-items: center; gap: 6px;
+        }
+        .btn-clear-history:hover { background: #fee2e2; color: #ef4444; border-color: #fee2e2; }
+
+        /* 歷史紀錄外框 */
+        .history-item-wrapper {
+            background: white;
+            border-radius: 12px;
+            border: 1px solid #f1f5f9;
+            margin-bottom: 15px;
+            overflow: hidden; 
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .history-item-wrapper:hover {
+            border-color: #3b82f6;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        /* 上半部：摘要 */
+        .h-summary {
+            padding: 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #fff;
+            position: relative;
+            z-index: 2;
+        }
+
+        .h-main { flex: 1; }
+        .h-title { font-size: 18px; font-weight: 700; color: #333; margin-bottom: 8px; }
+        .h-tags { display: flex; gap: 8px; margin-bottom: 8px; flex-wrap: wrap;}
+        .h-tag { font-size: 12px; background: #eff6ff; color: #3b82f6; padding: 4px 10px; border-radius: 20px; }
+        .h-meta { font-size: 13px; color: #94a3b8; display: flex; gap: 15px; }
+
+        .h-arrow { width: 30px; height: 30px; display: flex; align-items: center; justify-content: center; color: #94a3b8; transition: transform 0.3s; }
+        .history-item-wrapper.active .h-arrow { transform: rotate(180deg); color: #3b82f6; }
+
+        /* 下半部：詳細資料 (拉鍊區) */
+        .h-expansion {
+            max-height: 0; 
+            overflow: hidden;
+            background: #f8fafc;
+            transition: max-height 0.5s ease-in-out;
+            border-top: 1px solid transparent;
+        }
+
+        .history-item-wrapper.active .h-expansion {
+            max-height: 4000px; /* 拉長高度以免內容被切掉 */
+            border-top-color: #e2e8f0;
+            padding: 20px;
+        }
+
+        /* ★ 修改點：改成直式列表排列 (List View)，不是網格 */
+        .history-list-view {
+            display: flex;
+            flex-direction: column;
+            gap: 15px; /* 卡片之間的間距 */
+        }
+
+        /* 確保卡片樣式正確 */
+        .influencer-card {
+            background: white;
+            border-radius: 16px;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border: 1px solid #f1f5f9;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+            transition: transform 0.2s, box-shadow 0.2s;
+            position: relative; /* 為了鎖定遮罩 */
+        }
+
+        /* 鎖定樣式補強 (確保在 history 裡也會模糊) */
+        .influencer-card.locked .card-main-info,
+        .influencer-card.locked .card-metrics-panel {
+            filter: blur(6px);
+            opacity: 0.4;
+            pointer-events: none;
+        }
+
+        /* 刪除按鈕 */
+        .btn-delete-wrap { margin-left: 15px; padding-left: 15px; border-left: 1px solid #eee; }
+        .btn-delete { width: 32px; height: 32px; border-radius: 50%; border: 1px solid #e2e8f0; background: #fff; color: #94a3b8; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: 0.2s; }
+        .btn-delete:hover { background: #fee2e2; color: #ef4444; border-color: #ef4444; }
+
+        .empty-msg { text-align: center; padding: 50px; color: #94a3b8; }

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>歷史紀錄 - 網紅潛力發掘</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/aisearch.css"> 
+    <link rel="stylesheet" href="../css/history.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+</head>
+<body>
+
+   <aside class="sidebar">
+    <div class="logo-section">
+        <div class="custom-logo"><div class="shape s1"></div><div class="shape s2"></div></div>
+        <a href="../index.html" class="brand-title">網紅潛力發掘</a>
+    </div>
+    <nav class="side-menu">
+        <a href="aisearch.html" class="menu-item"><i class="fa-solid fa-wand-sparkles"></i> AI 找網紅</a>
+        <a href="history.html" class="menu-item active"><i class="fa-solid fa-magnifying-glass-chart"></i>歷史紀錄</a>
+        <a href="fav.html" class="menu-item"><i class="fa-solid fa-handshake"></i>我的最愛</a>
+    </nav>
+</aside>
+
+<main class="container">
+    <header class="top-bar">
+            <div class="top-actions">
+                
+         
+                
+                <div class="lang-select">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>繁體中文</span>
+                    <i class="fa-solid fa-chevron-down mini-arrow"></i>
+                </div>
+
+                <div class="user-profile">
+                    <div class="user-menu-container">
+    <div id="current-user-avatar" class="avatar"></div>
+    
+    <div class="user-dropdown">
+        <a href="profile.html" class="dropdown-item">
+            <i class="fa-regular fa-user"></i> 個人資料設定
+        </a>
+        
+        <div class="dropdown-divider"></div>
+        
+        <a href="javascript:void(0)" onclick="handleLogout()" class="menu-item">
+    <i class="fa-solid fa-right-from-bracket" ></i> 登出系統
+</a>
+    </div>
+</div>
+                </div>
+            </div>
+        </header>
+
+    <div class="history-container">
+        <div class="history-header">
+            <h1><i class="fa-solid fa-clock-rotate-left"></i> 歷史紀錄</h1>
+            <button class="btn-clear-history" onclick="clearAllHistory()"><i class="fa-solid fa-trash-can"></i> 清除全部</button>
+        </div>
+        
+        <div id="history-list-container"></div>
+    </div>
+</main>
+
+<script src="../js/history.js"></script>
+<script src="../js/auth.js"></script>
+<script>
+        checkAuth(); 
+    </script>
+
+
+</body>
+</html>

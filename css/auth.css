@@ -1,0 +1,154 @@
+@charset "UTF-8";
+
+/* 引用主樣式的變數，確保風格統一 */
+@import url('style.css');
+
+/* 認證頁面專用背景 */
+body.auth-body {
+    background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* 認證卡片容器 */
+.auth-container {
+    background: var(--bg-white);
+    width: 100%;
+    max-width: 480px; /* 稍微寬一點 */
+    padding: 50px 40px;
+    border-radius: 30px;
+    /* 使用你定義的 AI 紫色光暈陰影 */
+    box-shadow: var(--shadow-lg), var(--shadow-ai);
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+/* Logo 區域 */
+.auth-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.auth-logo .brand-title {
+    font-size: 26px;
+}
+
+/* 標題與副標題 */
+.auth-header h2 {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-bottom: 10px;
+}
+
+.auth-header p {
+    color: var(--text-secondary);
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+/* 表單區域 */
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px; /* 增加間距 */
+}
+
+/* 輸入框組 */
+.input-group {
+    position: relative;
+}
+
+.input-icon {
+    position: absolute;
+    left: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-light);
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+/* 膠囊狀輸入框 */
+.auth-input {
+    width: 100%;
+    height: 56px;
+    padding: 0 25px 0 55px; /* 左邊留位子給 icon */
+    border: 2px solid var(--border-light);
+    border-radius: 60px;
+    background: #f8fafc;
+    font-size: 16px;
+    color: var(--text-main);
+    font-weight: 500;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* 輸入框聚焦效果 */
+.auth-input:focus {
+    background: var(--bg-white);
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.15);
+}
+
+.auth-input:focus + .input-icon {
+    color: var(--primary-blue);
+}
+
+/* 漸層登入按鈕 */
+.btn-auth-submit {
+    background: linear-gradient(135deg, var(--primary-blue) 0%, var(--ai-purple) 100%);
+    color: white;
+    border: none;
+    height: 56px;
+    border-radius: 60px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 8px 20px -4px rgba(59, 130, 246, 0.5);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    letter-spacing: 0.5px;
+    margin-top: 10px;
+}
+
+.btn-auth-submit:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 12px 30px -4px rgba(59, 130, 246, 0.6);
+}
+
+/* 底部連結 */
+.auth-footer {
+    margin-top: 30px;
+    font-size: 15px;
+    color: var(--text-secondary);
+}
+
+.auth-link {
+    color: var(--primary-blue);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.auth-link:hover {
+    text-decoration: underline;
+}
+
+/* 錯誤訊息提示 */
+.error-message {
+    background-color: #fee2e2;
+    color: #ef4444;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    display: none; /* 預設隱藏 */
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}

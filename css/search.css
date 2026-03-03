@@ -1,0 +1,237 @@
+/* =========================================
+   【只修改搜尋欄位與篩選區】
+   ========================================= */
+
+/* 搜尋區塊背景 (選用，稍微調整間距) */
+.search-hero {
+    padding: 30px 0 10px;
+    background-color: transparent; /* 維持您原本背景 */
+}
+
+.search-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* --- 1. 搜尋大框框 (懸浮膠囊風格) --- */
+.search-input-group {
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid #edf2f7; /* 很淡的邊框 */
+    border-radius: 50px; /* 大圓角 */
+    padding: 6px 6px 6px 24px; /* 右邊 padding 小一點因為有按鈕 */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); /* 柔和陰影 */
+    transition: all 0.3s ease;
+    margin-bottom: 24px;
+    position: relative; /* 確保下拉選單定位 */
+}
+
+/* 當點擊搜尋框時，加深陰影 */
+.search-input-group:focus-within {
+    box-shadow: 0 8px 30px rgba(59, 130, 246, 0.15);
+    border-color: #bfdbfe;
+}
+
+/* 左側平台選擇 (YouTube) */
+.platform-filter {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #4a5568;
+    font-weight: 600;
+    font-size: 15px;
+    padding-right: 16px;
+    border-right: 1px solid #e2e8f0; /* 分隔線 */
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.platform-filter i.fa-youtube {
+    color: #ff0000;
+    font-size: 18px;
+}
+
+/* 中間輸入框 */
+#searchInput {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 0 16px;
+    font-size: 16px;
+    color: #2d3748;
+    background: transparent;
+    height: 48px;
+}
+
+#searchInput::placeholder {
+    color: #a0aec0;
+}
+
+/* 右側地點標籤 */
+.location-tag {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #718096;
+    font-size: 14px;
+    padding: 0 16px;
+    white-space: nowrap;
+}
+
+/* 搜尋按鈕 (圓形或橢圓) */
+#searchBtn {
+    background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%); /* 現代藍漸層 */
+    color: white;
+    border: none;
+    border-radius: 40px;
+    padding: 12px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+    transition: transform 0.2s, box-shadow 0.2s;
+    white-space: nowrap;
+}
+
+#searchBtn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.3);
+}
+
+#searchBtn:active {
+    transform: translateY(1px);
+}
+
+/* --- 2. 篩選按鈕列 (Filter Buttons) --- */
+.filter-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* 下拉選單的外層容器 */
+.dropdown-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+/* 單個篩選按鈕 */
+.filter-btn {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    padding: 8px 16px;
+    border-radius: 12px; /* 稍微圓一點 */
+    color: #4a5568;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s;
+}
+
+.filter-btn i {
+    font-size: 12px;
+    color: #a0aec0;
+    transition: transform 0.2s;
+}
+
+.filter-btn:hover, 
+.dropdown-wrapper:hover .filter-btn { /* 讓選單打開時按鈕也保持 hover 狀態 */
+    background: #f7fafc;
+    border-color: #cbd5e0;
+    color: #2d3748;
+}
+
+/* 點擊或激活狀態 */
+.filter-btn:active {
+    background: #edf2f7;
+}
+
+/* --- 下拉選單 (讓內容可以捲動的關鍵) --- */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    min-width: 180px;
+    background: #ffffff;
+    border: 1px solid #edf2f7;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+    padding: 6px;
+    z-index: 1000;
+    
+    /* ★★★ 關鍵設定：限制高度並允許捲動 ★★★ */
+    max-height: 300px; /* 超過 300px 就會出現捲軸 */
+    overflow-y: auto;  /* 垂直方向自動出現捲軸 */
+}
+
+/* 美化捲軸 (讓捲軸看起來比較細緻) */
+.dropdown-menu::-webkit-scrollbar {
+    width: 6px;
+}
+.dropdown-menu::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+.dropdown-menu::-webkit-scrollbar-thumb {
+    background: #cbd5e0;
+    border-radius: 4px;
+}
+.dropdown-menu::-webkit-scrollbar-thumb:hover {
+    background: #a0aec0;
+}
+
+/* 選單項目 */
+.dropdown-item {
+    padding: 10px 12px;
+    border-radius: 8px;
+    color: #4a5568;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.dropdown-item:hover {
+    background-color: #ebf8ff; /* 淺藍色背景 */
+    color: #3182ce; /* 藍色文字 */
+    font-weight: 500;
+}
+
+/* 下拉動畫 */
+@keyframes dropdownFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* (選用) 建議連結樣式，放在搜尋框下面 */
+.suggestion-bar {
+    margin-top: 12px;
+    margin-left: 10px;
+    font-size: 13px;
+    color: #718096;
+}
+.tag-link {
+    color: #3182ce;
+    text-decoration: none;
+    margin-right: 10px;
+    background: #ebf8ff;
+    padding: 2px 8px;
+    border-radius: 4px;
+}

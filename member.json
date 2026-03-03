@@ -1,0 +1,706 @@
+[
+  {
+    "id": 1,
+    "name": "馬丁在練",
+    "avatar": "images/馬丁在練.png",
+    "category": "運動",
+    "totalFans": "4,660",
+    "posts": [
+        "images/posts/馬丁在練1.jpg",
+        "images/posts/馬丁在練2.jpg",
+        "images/posts/馬丁在練3.jpg"
+    ],
+    "keywords": ["跑步", "健身", "馬拉松", "跑鞋", "運動", "訓練", "健康", "戶外", "越野跑", "路跑", "田徑", "增肌", "減脂", "核心訓練", "體能", "有氧", "重訓", "運動裝備", "實測", "開箱", "心肺功能", "肌力", "運動手錶", "Garmin", "配速", "暖身", "收操", "運動傷害", "恢復", "營養", "蛋白質", "飲食控制", "體態", "教練", "菜單", "挑戰", "紀錄", "生活", "Vlog", "戶外運動", "登山", "越野", "三鐵", "自行車", "肌耐力", "爆發力", "運動科學", "跑姿", "間歇跑", "長跑"],
+    "link": "https://www.youtube.com/@martinworkout_ing",
+    "platforms": [{ "type": "yt", "count": "4,660" }],
+    "metrics": { "engagement": "3.2%", "viewRate": "15.4%", "growth": "1.2%" }
+  },
+  {
+    "id": 2,
+    "name": "看電影學英文with Jules",
+    "avatar": "images/看電影學英文.png",
+    "category": "學習",
+    "totalFans": "4.84萬",
+     "posts": [
+        "images/posts/看電影學英文1.jpg",
+        "images/posts/看電影學英文2.png",
+        "images/posts/看電影學英文3.png"
+    ],
+    "keywords": ["英文", "電影", "語言", "學習", "教學", "歐美文化", "聽力", "教育", "美劇", "口說", "單字", "片語", "文法", "發音", "口音", "跟讀", "字幕", "翻譯", "影評", "經典台詞", "多益", "托福", "雅思", "留學", "外語", "自學", "效率", "筆記", "文化差異", "生活英文", "實用英文", "職場英文", "對話", "溝通", "演講", "訪談", "知識", "成長", "解析", "彩蛋", "劇情", "好萊塢", "演員", "娛樂", "興趣", "跨文化", "國際觀", "雙語", "檢定", "看劇"],
+    "link": "https://www.youtube.com/@%E7%9C%8B%E9%9B%BB%E5%BD%B1%E5%AD%B8%E8%8B%B1%E6%96%87withjules",
+    "platforms": [{ "type": "yt", "count": "4.84萬" }],
+    "metrics": { "engagement": "1.5%", "viewRate": "8.2%", "growth": "0.5%" }
+  },
+  {
+    "id": 3,
+    "name": "JEN's English Hub",
+    "avatar": "images/JEN's English Hub.png",
+    "category": "學習",
+    "totalFans": "2.82萬",
+     "posts": [
+        "images/posts/JEN1.png",
+        "images/posts/JEN2.png",
+        "images/posts/JEN3.png"
+    ],
+    "keywords": ["英文", "多益", "檢定", "口說", "教學", "職場英文", "語言", "知識", "商用英文", "Email", "面試", "履歷", "會議", "簡報", "聽力技巧", "閱讀", "寫作", "文法解析", "單字量", "考試攻略", "解題", "證照", "外商", "升遷", "溝通技巧", "發音導正", "美式英文", "英式英文", "日常會話", "旅遊英文", "自學資源", "線上課程", "學習方法", "效率", "筆記術", "單字卡", "片語應用", "時態", "介系詞", "連接詞", "長難句", "翻譯練習", "模擬考", "金色證書", "雅思", "托福", "留學", "英文新聞", "國際時事", "自我提升"],
+    "link": "https://www.youtube.com/@JensEnglishHub",
+    "platforms": [{ "type": "yt", "count": "2.82萬" }],
+    "metrics": { "engagement": "2.1%", "viewRate": "10.5%", "growth": "2.1%" }
+  },
+  {
+    "id": 4,
+    "name": "懶散日記 Lazy TV",
+    "avatar": "images/懶散日記.png",
+    "category": "旅遊",
+    "totalFans": "4.79萬",
+      "posts": [
+        "images/posts/懶散日記1.png",
+        "images/posts/懶散日記2.png",
+        "images/posts/懶散日記3.png"
+    ],
+    "keywords": ["旅遊", "住宿", "飯店", "開箱", "美食", "景點", "放鬆", "度假", "吃到飽", "Buffet", "溫泉", "泡湯", "五星級", "CP值", "國內旅遊", "國旅", "親子旅遊", "情侶約會", "打卡", "網美", "自助餐", "奢華", "享受", "生活", "Vlog", "體驗", "評測", "導覽", "行程", "攻略", "懶人包", "必吃", "必去", "秘境", "民宿", "露營", "Glamping", "海景", "山景", "度假村", "Villa", "設施", "早餐", "下午茶", "晚餐", "優惠", "折扣", "訂房", "交通", "休閒"],
+    "link": "www.youtube.com/@懶散日記",
+    "platforms": [{ "type": "yt", "count": "4.79萬" }],
+    "metrics": { "engagement": "4.5%", "viewRate": "22.1%", "growth": "5.3%" }
+  },
+  {
+    "id": 5,
+    "name": "源源CHENGYAN",
+    "avatar": "images/源源 CHENGYAN.png",
+    "category": "旅遊",
+    "totalFans": "1.15萬",
+    "posts": [
+        "images/posts/源源1.png",
+        "images/posts/源源2.png",
+        "images/posts/源源3.png"
+    ],
+    "keywords": ["旅遊", "攝影", "冒險", "戶外", "Vlog", "質感", "剪輯", "探索", "旅行", "紀錄", "生活風格", "Cinematic", "運鏡", "調色", "空拍", "無人機", "相機", "器材", "教學", "故事", "人文", "風景", "自然", "登山", "露營", "公路旅行", "機車旅遊", "背包客", "獨旅", "秘境", "深度旅遊", "文化", "體驗", "創作", "YouTuber", "影片製作", "B-roll", "視覺", "美學", "音樂", "氛圍", "療癒", "放鬆", "國內旅遊", "國外旅遊", "打卡", "景點推薦", "行程規劃", "自由行", "挑戰"],
+    "link": "https://www.youtube.com/@CHENGYAN-zn4rm",
+    "platforms": [{ "type": "yt", "count": "1.15萬" }],
+    "metrics": { "engagement": "2.8%", "viewRate": "14.2%", "growth": "1.1%" }
+  },
+  {
+    "id": 6,
+    "name": "我的任意門Jane Travel",
+    "avatar": "images/我的任意門 Jane Travel.png",
+    "category": "旅遊",
+    "totalFans": "2.8萬",
+    "posts": [
+        "images/posts/我的任意門1.png",
+        "images/posts/我的任意門2.png",
+        "images/posts/我的任意門3.jpg"
+    ],
+    "keywords": ["國外旅遊", "機票", "自由行", "攻略", "歐洲", "窮遊", "背包客", "景點", "省錢", "預算", "交通", "住宿", "青旅", "Hostel", "獨旅", "女生獨旅", "安全", "防盜", "打包", "行李", "簽證", "保險", "必買", "必吃", "美食", "文化", "歷史", "建築", "博物館", "美術館", "行程", "規劃", "懶人包", "火車", "巴士", "廉航", "轉機", "機場", "免稅", "伴手禮", "體驗", "冒險", "沙發衝浪", "當地人", "秘境", "打卡", "風景", "攝影", "Vlog", "環遊世界"],
+    "link": "https://www.youtube.com/@amazingadventures8",
+    "platforms": [{ "type": "yt", "count": "2.8萬" }],
+    "metrics": { "engagement": "1.9%", "viewRate": "9.8%", "growth": "-0.2%" }
+  },
+  {
+    "id": 7,
+    "name": "馬它 Mata Chan",
+    "avatar": "images/馬它 Mata Chan.png",
+    "category": "日常",
+    "totalFans": "3.2萬",
+    "posts": [
+        "images/posts/馬它1.jpg",
+        "images/posts/馬它2.png",
+        "images/posts/馬它3.png"
+    ],
+    "keywords": ["日常", "聊天", "生活", "少女", "開箱", "陪伴", "心情", "Vlog", "穿搭", "美妝", "保養", "大學生", "租屋", "佈置", "RoomTour", "購物", "Haul", "淘寶", "蝦皮", "網購", "美食", "吃播", "感情", "戀愛", "友情", "煩惱", "Q&A", "心理測驗", "星座", "療癒", "放鬆", "儀式感", "打工", "實習", "成長", "自媒體", "經營", "YouTuber", "挑戰", "一日系列", "搞笑", "幽默", "真實", "分享", "推薦", "好物", "愛用", "雷品", "彩妝", "時尚"],
+    "link": "www.youtube.com/@mata0629",
+    "platforms": [{ "type": "yt", "count": "3.2萬" }],
+    "metrics": { "engagement": "3.3%", "viewRate": "18.5%", "growth": "3.4%" }
+  },
+  {
+    "id": 8,
+    "name": "瑞緹Areti",
+    "avatar": "images/瑞緹Areti.png",
+    "category": "學習",
+    "totalFans": "1.27萬",
+    "posts": [
+        "images/posts/瑞緹1.jpg",
+        "images/posts/瑞緹2.jpg",
+        "images/posts/瑞緹3.jpg"
+    ],
+    "keywords": ["讀書", "筆記", "自律", "成長", "學生", "效率", "文具", "考研", "研究所", "大學", "高中", "學測", "指考", "分科測驗", "時間管理", "計畫", "手帳", "子彈筆記", "Notion", "iPad", "GoodNotes", "電子筆記", "書桌", "DeskTour", "文具控", "開箱", "學習方法", "記憶術", "專注力", "番茄鐘", "讀書Vlog", "StudyWithMe", "療癒", "ASMR", "白噪音", "正能量", "心靈雞湯", "閱讀", "書籍推薦", "自我提升", "目標", "夢想", "職涯", "實習", "生活", "日常", "排版", "美感", "設計", "整理"],
+    "link": "https://www.youtube.com/feed/subscriptions/UCw2PykXljMFS6CJTldSzBXw",
+    "platforms": [{ "type": "yt", "count": "1.27萬" }],
+    "metrics": { "engagement": "2.5%", "viewRate": "12.0%", "growth": "0.8%" }
+  },
+  {
+    "id": 9,
+    "name": "udn寵物部落",
+    "avatar": "images/udn寵物部落.png",
+    "category": "寵物",
+    "totalFans": "1.3萬",
+    "posts": [
+        "images/posts/udn寵物部落1.jpg",
+        "images/posts/udn寵物部落2.png",
+        "images/posts/udn寵物部落3.png"
+    ],
+    "keywords": ["貓", "狗", "寵物", "毛小孩", "萌寵", "動物", "療癒", "照護", "領養", "浪浪", "救援", "收容所", "訓練", "行為", "教學", "知識", "健康", "飲食", "飼料", "罐頭", "零食", "開箱", "玩具", "用品", "貓砂", "洗澡", "美容", "剪指甲", "散步", "互動", "搞笑", "可愛", "短片", "Shorts", "獸醫", "疾病", "預防", "疫苗", "結紮", "晶片", "保險", "友善", "餐廳", "住宿", "旅遊", "新聞", "時事", "故事", "陪伴", "家庭"],
+    "link": "https://www.youtube.com/@udnpet",
+    "platforms": [{ "type": "yt", "count": "1.3萬" }],
+    "metrics": { "engagement": "5.1%", "viewRate": "30.2%", "growth": "4.5%" }
+  },
+  {
+    "id": 10,
+    "name": "魚兒一家樂yo遊",
+    "avatar": "images/魚兒一家樂yo遊.png",
+    "category": "旅遊",
+    "totalFans": "5,430",
+    "posts": [
+        "images/posts/魚兒一家樂yo遊1.jpg",
+        "images/posts/魚兒一家樂yo遊2.jpg",
+        "images/posts/魚兒一家樂yo遊3.png"
+    ],
+    "keywords": ["親子", "家庭", "露營", "旅遊", "小孩", "戶外", "景點", "玩樂", "育兒", "成長", "紀錄", "Vlog", "國內旅遊", "公園", "遊樂園", "觀光工廠", "博物館", "農場", "動物園", "海邊", "玩水", "野餐", "營地", "裝備", "帳篷", "開箱", "DIY", "手作", "美食", "餐廳", "住宿", "飯店", "民宿", "友善設施", "行程", "規劃", "攻略", "放電", "假日", "週末", "寒假", "暑假", "連假", "慶生", "活動", "體驗", "自然", "生態", "教育", "陪伴"],
+    "link": "https://www.youtube.com/@littlecolafish",
+    "platforms": [{ "type": "yt", "count": "5,430" }],
+    "metrics": { "engagement": "1.8%", "viewRate": "7.5%", "growth": "0.3%" }
+  },
+  {
+    "id": 11,
+    "name": "Veggie365",
+    "avatar": "images/Veggie365.png",
+    "category": "飲食",
+    "totalFans": "3.61萬",
+    "posts": [
+        "images/posts/Veggie3651.jpg",
+        "images/posts/Veggie3652.jpg",
+        "images/posts/Veggie3653.jpg"
+    ],
+    "keywords": ["素食", "蔬食", "料理", "食譜", "健康", "環保", "美食", "烹飪", "全素", "Vegan", "蛋奶素", "五辛素", "植物肉", "未來肉", "減碳", "有機", "天然", "食材", "營養", "減肥", "瘦身", "低卡", "低脂", "高蛋白", "健身餐", "便當", "備餐", "早午餐", "晚餐", "點心", "烘焙", "甜點", "無麩質", "過敏", "餐廳推薦", "探店", "開箱", "便利商店", "超市", "採買", "教學", "技巧", "廚房", "家電", "生活", "Vlog", "理念", "動物權", "永續", "愛地球"],
+    "link": "https://www.youtube.com/@Veggie365",
+    "platforms": [{ "type": "yt", "count": "3.61萬" }],
+    "metrics": { "engagement": "2.2%", "viewRate": "11.1%", "growth": "1.5%" }
+  },
+  {
+    "id": 12,
+    "name": "Joyous 工程師の師",
+    "avatar": "images/Joyous 工程師の師.png",
+    "category": "科技",
+    "totalFans": "1.19萬",
+    "posts": [
+        "images/posts/Joyous1.webp",
+        "images/posts/Joyous2.webp",
+        "images/posts/Joyous3.webp"
+    ],
+    "keywords": ["工程師", "程式", "軟體", "科技", "職涯", "教學", "AI", "電腦", "Coding", "Programming", "Python", "JavaScript", "Java", "C++", "網頁開發", "前端", "後端", "全端", "App", "資料庫", "演算法", "資料結構", "面試", "履歷", "薪水", "轉職", "自學", "Bootcamp", "資策會", "培訓", "矽谷", "外商", "遠端工作", "接案", "自由工作者", "科技業", "趨勢", "ChatGPT", "LLM", "機器學習", "數據分析", "開發工具", "IDE", "Git", "GitHub", "專案", "作品集", "經驗分享", "心態", "成長"],
+    "link": "https://youtube.com/@joyous-code_teacher",
+    "platforms": [{ "type": "yt", "count": "1.19萬" }],
+    "metrics": { "engagement": "4.0%", "viewRate": "25.6%", "growth": "6.2%" }
+  },
+  {
+    "id": 13,
+    "name": "輕鬆學游泳",
+    "avatar": "images/輕鬆學游泳.png",
+    "category": "運動",
+    "totalFans": "9,530",
+    "posts": [
+        "images/posts/輕鬆學游泳1.png",
+        "images/posts/輕鬆學游泳2.png",
+        "images/posts/輕鬆學游泳3.jpg"
+    ],
+    "keywords": ["游泳", "水上運動", "教學", "技巧", "健身", "健康", "訓練", "運動", "自由式", "蛙式", "仰式", "蝶式", "換氣", "划手", "踢水", "轉身", "跳水", "泳姿", "矯正", "初學者", "入門", "進階", "鐵人三項", "開放水域", "救生", "防溺", "暖身", "水感", "浮力", "阻力", "泳鏡", "泳帽", "泳衣", "裝備", "教練", "課程", "體能", "心肺", "減脂", "塑身", "核心", "復健", "水中運動", "親子游泳", "嬰兒游泳", "比賽", "紀錄", "生活", "Vlog", "挑戰"],
+    "link": "www.youtube.com/@輕鬆學游泳",
+    "platforms": [{ "type": "yt", "count": "9,530" }],
+    "metrics": { "engagement": "1.6%", "viewRate": "8.8%", "growth": "0.7%" }
+  },
+  {
+    "id": 14,
+    "name": "雅比斯塗鴉樂-Jabez Doodle fun",
+    "avatar": "images/雅比斯塗鴉樂‧Jabez Doodle fun.png",
+    "category": "繪畫",
+    "totalFans": "2,700",
+    "posts": [
+        "images/posts/雅比斯塗鴉樂1.jpg",
+        "images/posts/雅比斯塗鴉樂2.jpg",
+        "images/posts/雅比斯塗鴉樂3.jpg"
+    ],
+    "keywords": ["繪畫", "塗鴉", "兒童", "教學", "藝術", "創作", "色彩", "手繪", "美術", "畫畫", "著色", "蠟筆", "水彩", "色鉛筆", "彩色筆", "壓克力", "素描", "創意", "想像力", "啟蒙", "教育", "親子", "互動", "DIY", "卡片", "勞作", "摺紙", "剪貼", "美感", "設計", "圖案", "插畫", "卡通", "動漫", "人物", "動物", "風景", "靜物", "技巧", "入門", "初學者", "療癒", "放鬆", "興趣", "培養", "才藝", "課程", "分享", "展示", "比賽"],
+    "link": "https://youtube.com/@jabezdoodlefun",
+    "platforms": [{ "type": "yt", "count": "2,700" }],
+    "metrics": { "engagement": "3.5%", "viewRate": "16.7%", "growth": "2.8%" }
+  },
+  {
+    "id": 15,
+    "name": "我是Jeremy 斜槓我和你",
+    "avatar": "images/我是Jeremy 斜槓我和你.jpg",
+    "category": "教學",
+    "totalFans": "3,620",
+    "posts": [
+        "images/posts/我是Jeremy 斜槓我和你1.png",
+        "images/posts/我是Jeremy 斜槓我和你2.png",
+        "images/posts/我是Jeremy 斜槓我和你3.png"
+    ],
+    "keywords": ["斜槓", "自媒體", "行銷", "職涯", "賺錢", "經營", "個人品牌", "知識", "副業", "被動收入", "創業", "YouTuber", "Podcaster", "部落客", "IG", "社群", "流量", "變現", "廣告", "業配", "聯盟行銷", "內容創作", "剪輯", "拍攝", "腳本", "企劃", "SEO", "關鍵字", "演算法", "數據分析", "粉絲", "互動", "直播", "課程", "電子書", "諮詢", "教練", "心態", "成長", "效率", "工具", "軟體", "AI", "ChatGPT", "趨勢", "觀察", "案例", "訪談", "經驗", "分享"],
+    "link": "www.youtube.com/@Jeremy-xl7lw",
+    "platforms": [{ "type": "yt", "count": "3,620" }],
+    "metrics": { "engagement": "2.9%", "viewRate": "13.4%", "growth": "1.9%" }
+  },
+  {
+    "id": 16,
+    "name": "Annzii 安子",
+    "avatar": "images/Annzii安子.png",
+    "category": "旅遊",
+    "totalFans": "2.37萬",
+    "posts": [
+        "images/posts/Annzii安子1.jpg",
+        "images/posts/Annzii安子2.jpg",
+        "images/posts/Annzii安子3.jpg"
+    ],
+    "keywords": ["獨旅", "歐洲", "國外旅遊", "背包客", "Vlog", "冒險", "體驗", "景點", "女生獨旅", "安全", "住宿", "青旅", "Hostel", "沙發衝浪", "交通", "火車", "巴士", "廉航", "機票", "省錢", "預算", "窮遊", "行程", "規劃", "攻略", "必去", "必吃", "美食", "文化", "歷史", "建築", "博物館", "美術館", "風景", "攝影", "打卡", "秘境", "當地人", "交友", "故事", "分享", "心情", "成長", "挑戰", "跨出舒適圈", "行李", "打包", "裝備", "好物", "推薦"],
+    "link": "www.youtube.com/@byAnnzii",
+    "platforms": [{ "type": "yt", "count": "2.37萬" }],
+    "metrics": { "engagement": "4.2%", "viewRate": "20.5%", "growth": "4.1%" }
+  },
+  {
+    "id": 17,
+    "name": "HUE 詼姑娘",
+    "avatar": "images/HUE 詼姑娘.png",
+    "category": "花藝",
+    "totalFans": "2,830",
+    "posts": [
+        "images/posts/HUE1.jpg",
+        "images/posts/HUE2.jpg",
+        "images/posts/HUE3.jpg"
+    ],
+    "keywords": ["花藝", "插花", "植物", "美學", "手作", "生活質感", "佈置", "設計", "花束", "盆花", "乾燥花", "永生花", "不凋花", "鮮花", "養護", "照顧", "教學", "課程", "DIY", "婚禮", "捧花", "胸花", "花圈", "節日", "禮物", "包裝", "色彩", "搭配", "空間", "裝飾", "居家", "風格", "韓系", "歐式", "日式", "花店", "創業", "經營", "日常", "Vlog", "療癒", "放鬆", "心情", "儀式感", "美感", "藝術", "創作", "分享", "靈感", "自然"],
+    "link": "https://youtube.com/@hue8745",
+    "platforms": [{ "type": "yt", "count": "2,830" }],
+    "metrics": { "engagement": "3.8%", "viewRate": "19.2%", "growth": "3.5%" }
+  },
+  {
+    "id": 18,
+    "name": "擺Ya豆腐",
+    "avatar": "images/擺Ya豆腐.png",
+    "category": "學生日常",
+    "totalFans": "2.91萬",
+    "posts": [
+        "images/posts/擺Ya豆腐1.png",
+        "images/posts/擺Ya豆腐2.png",
+        "images/posts/擺Ya豆腐3.png"
+    ],
+    "keywords": ["學生", "校園", "搞笑", "朋友", "青春", "大學", "Vlog", "日常", "高中", "社團", "宿舍", "租屋", "上課", "考試", "作業", "報告", "專題", "打工", "實習", "戀愛", "感情", "曖昧", "分手", "幹話", "幽默", "娛樂", "挑戰", "惡整", "企劃", "遊戲", "真心話", "大冒險", "出去玩", "旅遊", "美食", "吃播", "開箱", "好物", "穿搭", "美妝", "保養", "煩惱", "心事", "聊天", "Q&A", "成長", "回憶", "畢業", "迷因", "短片"],
+    "link": "https://www.youtube.com/@tofu18dream",
+    "platforms": [{ "type": "yt", "count": "2.91萬" }],
+    "metrics": { "engagement": "5.5%", "viewRate": "28.4%", "growth": "6.7%" }
+  },
+  {
+    "id": 19,
+    "name": "菜菜",
+    "avatar": "images/菜菜.png",
+    "category": "學生日常",
+    "totalFans": "2.11萬",
+    "posts": [
+        "images/posts/菜菜1.png",
+        "images/posts/菜菜2.png",
+        "images/posts/菜菜3.png"
+    ],
+    "keywords": ["學生", "讀書", "手帳", "文具", "筆記", "校園", "生活", "療癒", "Vlog", "StudyWithMe", "書桌", "DeskTour", "佈置", "房間", "租屋", "收納", "整理", "斷捨離", "開箱", "文具控", "貼紙", "紙膠帶", "印章", "拼貼", "手作", "DIY", "畫畫", "插畫", "平板", "iPad", "GoodNotes", "電子手帳", "時間管理", "計畫", "目標", "自律", "成長", "心情", "日記", "分享", "推薦", "好物", "愛用", "日常", "上課", "考試", "作業", "放鬆", "儀式感", "美感"],
+    "link": "https://www.youtube.com/@user-nanaco",
+    "platforms": [{ "type": "yt", "count": "2.11萬" }],
+    "metrics": { "engagement": "4.8%", "viewRate": "24.1%", "growth": "5.2%" }
+  },
+  {
+    "id": 20,
+    "name": "ahgase ncc",
+    "avatar": "images/ahgase ncc.png",
+    "category": "學生日常",
+    "totalFans": "3.64萬",
+    "posts": [
+        "images/posts/ahgase1.png",
+        "images/posts/ahgase2.png",
+        "images/posts/ahgase3.png"
+    ],
+    "keywords": ["追星", "KPOP", "開箱", "粉絲", "學生", "日常", "Vlog", "韓團", "專輯", "小卡", "周邊", "應援", "演唱會", "見面會", "簽售", "手燈", "收藏", "收納", "裝飾", "卡冊", "咕卡", "手作", "DIY", "迷妹", "迷弟", "韓國", "文化", "旅遊", "代購", "團購", "推坑", "分享", "推薦", "好物", "愛用", "雷品", "美妝", "穿搭", "韓系", "生活", "校園", "讀書", "朋友", "聊天", "Q&A", "挑戰", "反應", "Reaction", "舞蹈", "Cover"],
+    "link": "https://www.youtube.com/@ahgasencc",
+    "platforms": [{ "type": "yt", "count": "3.64萬" }],
+    "metrics": { "engagement": "6.2%", "viewRate": "35.6%", "growth": "8.4%" }
+  },
+  {
+    "id": 21,
+    "name": "Daisy fu",
+    "avatar": "images/Daisy fu.png",
+    "category": "學生日常",
+    "totalFans": "5,350",
+    "posts": [
+        "images/posts/Daisy fu1.png",
+        "images/posts/Daisy fu2.png",
+        "images/posts/Daisy fu3.png"
+    ],
+    "keywords": ["穿搭", "美妝", "學生", "少女", "日常", "Vlog", "生活", "時尚", "風格", "韓系", "日系", "歐美", "淘寶", "蝦皮", "網拍", "開箱", "試穿", "Haul", "購物", "好物", "推薦", "愛用", "雷品", "化妝", "保養", "髮型", "美甲", "變美", "自信", "成長", "心情", "聊天", "Q&A", "煩惱", "感情", "朋友", "校園", "讀書", "打工", "旅遊", "美食", "咖啡廳", "打卡", "拍照", "修圖", "濾鏡", "IG", "經營", "YouTuber", "分享"],
+    "link": "https://www.youtube.com/@Buulanii_",
+    "platforms": [{ "type": "yt", "count": "5,350" }],
+    "metrics": { "engagement": "2.4%", "viewRate": "10.8%", "growth": "1.6%" }
+  },
+  {
+    "id": 22,
+    "name": "Ben Hsu",
+    "avatar": "images/Ben Hsu.png",
+    "category": "資料科學",
+    "totalFans": "6,550",
+    "posts": [
+        "images/posts/BenHsu1.png",
+        "images/posts/BenHsu2.png",
+        "images/posts/BenHsu3.jpg"
+    ],
+    "keywords": ["資料科學", "Python", "程式", "數據分析", "AI", "職涯", "科技", "教學", "DataScience", "MachineLearning", "DeepLearning", "機器學習", "深度學習", "人工智慧", "大數據", "BigData", "SQL", "資料庫", "爬蟲", "WebScraping", "自動化", "視覺化", "Tableau", "PowerBI", "Excel", "統計", "數學", "演算法", "模型", "預測", "Kaggle", "競賽", "專案", "作品集", "面試", "履歷", "薪水", "轉職", "自學", "線上課程", "Coursera", "Udemy", "書籍", "推薦", "工具", "軟體", "開發", "環境", "Jupyter", "Pandas"],
+    "link": "https://youtube.com/@benhsu501",
+    "platforms": [{ "type": "yt", "count": "6,550" }],
+    "metrics": { "engagement": "1.7%", "viewRate": "8.9%", "growth": "1.0%" }
+  },
+  {
+    "id": 23,
+    "name": "Easy Note Origami 便條摺學",
+    "avatar": "images/Easy Note Origami 便條摺學.png",
+    "category": "手作",
+    "totalFans": "4.61萬",
+    "posts": [
+        "images/posts/Easy Note Origami 便條摺學1.jpg",
+        "images/posts/Easy Note Origami 便條摺學2.jpg",
+        "images/posts/Easy Note Origami 便條摺學3.jpg"
+    ],
+    "keywords": ["摺紙", "手作", "DIY", "紙藝", "藝術", "教學", "創意", "療癒", "便條紙", "色紙", "回收", "環保", "裝飾", "佈置", "禮物", "包裝", "卡片", "信封", "書籤", "收納", "盒子", "動物", "花朵", "星星", "愛心", "幾何", "立體", "平面", "技巧", "入門", "初學者", "親子", "互動", "勞作", "美勞", "學校", "安親班", "活動", "節日", "聖誕節", "新年", "情人節", "母親節", "父親節", "萬聖節", "設計", "美感", "配色", "耐心", "專注"],
+    "link": "https://youtube.com/@easynoteorigami",
+    "platforms": [{ "type": "yt", "count": "4.61萬" }],
+    "metrics": { "engagement": "3.6%", "viewRate": "17.4%", "growth": "2.9%" }
+  },
+  {
+    "id": 24,
+    "name": "三聲有幸",
+    "avatar": "images/三聲有幸.png",
+    "category": "訪談",
+    "totalFans": "6,860",
+    "posts": [
+        "images/posts/三聲有幸1.jpg",
+        "images/posts/三聲有幸2.jpg",
+        "images/posts/三聲有幸3.jpg"
+    ],
+    "keywords": ["Podcast", "訪談", "觀點", "故事", "人生", "社會", "聊天", "議題", "時事", "新聞", "評論", "思考", "哲學", "價值觀", "感情", "兩性", "職場", "工作", "生活", "經驗", "分享", "幽默", "搞笑", "輕鬆", "深度", "來賓", "專訪", "名人", "素人", "心理", "情緒", "成長", "自我", "人際關係", "溝通", "衝突", "和解", "夢想", "挫折", "成功", "失敗", "選擇", "改變", "趨勢", "文化", "觀察", "娛樂", "休閒", "聽覺", "陪伴"],
+    "link": "https://youtube.com/@luckythreepodcast",
+    "platforms": [{ "type": "yt", "count": "6,860" }],
+    "metrics": { "engagement": "2.0%", "viewRate": "9.5%", "growth": "0.9%" }
+  },
+  {
+    "id": 25,
+    "name": "陳修平的師傅商學院",
+    "avatar": "images/陳修平的師父商學院.png",
+    "category": "訪談",
+    "totalFans": "8,960",
+    "posts": [
+        "images/posts/陳修平的師傅商學院1.jpg",
+        "images/posts/陳修平的師傅商學院2.jpg",
+        "images/posts/陳修平的師傅商學院3.jpg"
+    ],
+    "keywords": ["商業", "創業", "管理", "職場", "知識", "訪談", "財經", "成功", "老闆", "CEO", "領導", "策略", "行銷", "品牌", "銷售", "業務", "投資", "理財", "經濟", "趨勢", "數位轉型", "創新", "思維", "邏輯", "決策", "問題解決", "團隊", "組織", "文化", "人資", "招募", "培訓", "效率", "生產力", "工具", "軟體", "案例", "分析", "故事", "經驗", "傳承", "導師", "教練", "顧問", "學習", "成長", "競爭力", "優勢", "職涯規劃", "自我提升"],
+    "link": "www.youtube.com/@joeychen-shifu",
+    "platforms": [{ "type": "yt", "count": "8,960" }],
+    "metrics": { "engagement": "1.4%", "viewRate": "7.2%", "growth": "0.4%" }
+  },
+  {
+    "id": 26,
+    "name": "畫家宇宙PainterVerse",
+    "avatar": "images/畫家宇宙PainterVerse.png",
+    "category": "繪畫",
+    "totalFans": "1.17萬",
+    "posts": [
+        "images/posts/畫家宇宙PainterVerse1.jpg",
+        "images/posts/畫家宇宙PainterVerse2.jpg",
+        "images/posts/畫家宇宙PainterVerse3.jpg"
+    ],
+    "keywords": ["數位繪圖", "插畫", "藝術", "設計", "教學", "創作", "視覺", "Procreate", "Photoshop", "ClipStudioPaint", "電繪", "板繪", "手繪", "素描", "色彩", "光影", "構圖", "透視", "人體", "骨架", "角色", "場景", "概念藝術", "漫畫", "動漫", "遊戲美術", "接案", "作品集", "職涯", "分享", "過程", "縮時", "SpeedPaint", "筆刷", "技巧", "素材", "靈感", "風格", "練習", "挑戰", "評圖", "改圖", "直播", "互動", "社群", "展覽", "比賽", "美學", "創意", "想像力"],
+    "link": "https://youtube.com/@painterverse-gd8lt",
+    "platforms": [{ "type": "yt", "count": "1.17萬" }],
+    "metrics": { "engagement": "2.7%", "viewRate": "13.8%", "growth": "1.8%" }
+  },
+  {
+    "id": 27,
+    "name": "學習力專家🌱Yellow",
+    "avatar": "images/Yellow聊聊.png",
+    "category": "學習",
+    "totalFans": "2.04萬",
+    "posts": [
+        "images/posts/學習力專家1.jpg",
+        "images/posts/學習力專家2.jpg",
+        "images/posts/學習力專家3.jpg"
+    ],
+    "keywords": ["讀書方法", "記憶術", "考試", "效率", "大腦", "成長", "教育", "心理學", "專注力", "心流", "時間管理", "筆記術", "心智圖", "速讀", "理解力", "邏輯", "思考", "批判性思考", "解決問題", "自學", "線上課程", "閱讀", "書籍", "推薦", "知識", "科普", "神經科學", "認知科學", "情緒", "壓力", "焦慮", "拖延症", "習慣", "原子習慣", "目標", "計畫", "執行力", "自律", "動機", "熱情", "天賦", "優勢", "職涯", "生涯", "規劃", "升學", "面試", "備審", "學習歷程", "自我探索"],
+    "link": "https://youtube.com/@learn_smarter",
+    "platforms": [{ "type": "yt", "count": "2.04萬" }],
+    "metrics": { "engagement": "3.1%", "viewRate": "15.1%", "growth": "2.2%" }
+  },
+  {
+    "id": 28,
+    "name": "植物生活知識家",
+    "avatar": "images/植物生活知識家.png",
+    "category": "園藝",
+    "totalFans": "8,140",
+    "posts": [
+        "images/posts/植物生活知識家1.jpg",
+        "images/posts/植物生活知識家2.jpg",
+        "images/posts/植物生活知識家3.jpg"
+    ],
+    "keywords": ["園藝", "植物", "盆栽", "種植", "綠手指", "居家", "自然", "花草", "多肉", "觀葉植物", "室內植物", "陽台", "花園", "佈置", "裝飾", "土壤", "介質", "肥料", "澆水", "日照", "溫度", "濕度", "繁殖", "扦插", "分株", "播種", "修剪", "換盆", "病蟲害", "防治", "農藥", "有機", "資材", "工具", "花盆", "架子", "燈具", "溫室", "品種", "介紹", "圖鑑", "新手", "入門", "教學", "技巧", "問題解答", "療癒", "放鬆", "生活", "美學"],
+    "link": "www.youtube.com/@植物生活知識家",
+    "platforms": [{ "type": "yt", "count": "8,140" }],
+    "metrics": { "engagement": "2.3%", "viewRate": "11.6%", "growth": "1.3%" }
+  },
+  {
+    "id": 29,
+    "name": "木工阿彥",
+    "avatar": "images/木工阿彥.png",
+    "category": "裝潢",
+    "totalFans": "3.47萬",
+    "posts": [
+        "images/posts/木工阿彥1.jpg",
+        "images/posts/木工阿彥2.jpg",
+        "images/posts/木工阿彥3.jpg"
+    ],
+    "keywords": ["木工", "DIY", "家具", "裝潢", "改造", "工具", "修繕", "職人", "手作", "設計", "室內設計", "居家", "佈置", "收納", "櫃子", "桌子", "椅子", "層架", "地板", "牆面", "油漆", "水電", "泥作", "技巧", "教學", "入門", "初學者", "安全", "材料", "木頭", "板材", "五金", "零件", "電動工具", "電鑽", "鋸子", "砂磨機", "開箱", "評測", "工作坊", "課程", "接案", "報價", "施工", "流程", "監工", "驗屋", "老屋翻新", "租屋改造", "省錢"],
+    "link": "https://youtube.com/@carpenteryen",
+    "platforms": [{ "type": "yt", "count": "3.47萬" }],
+    "metrics": { "engagement": "3.9%", "viewRate": "20.1%", "growth": "3.8%" }
+  },
+  {
+    "id": 30,
+    "name": "GOJIM 狗俊",
+    "avatar": "images/GOJIM 狗俊.png",
+    "category": "攝影",
+    "totalFans": "5,520",
+    "posts": [
+        "images/posts/GOJIM 狗俊1.png",
+        "images/posts/GOJIM 狗俊2.jpg",
+        "images/posts/GOJIM 狗俊3.jpg"
+    ],
+    "keywords": ["攝影", "相機", "剪輯", "影片", "教學", "器材", "創作", "視覺", "拍照", "錄影", "Vlog", "電影感", "Cinematic", "運鏡", "構圖", "光影", "調色", "ColorGrading", "LUTs", "Premiere", "DaVinci", "FinalCut", "軟體", "特效", "轉場", "音樂", "音效", "收音", "麥克風", "燈光", "佈光", "腳架", "穩定器", "無人機", "空拍", "鏡頭", "評測", "開箱", "比較", "Sony", "Canon", "Nikon", "Fuji", "GoPro", "手機攝影", "iPhone", "YouTuber", "自媒體", "接案", "報價"],
+    "link": "https://youtube.com/@gojim8847",
+    "platforms": [{ "type": "yt", "count": "5,520" }],
+    "metrics": { "engagement": "1.9%", "viewRate": "9.1%", "growth": "0.6%" }
+  },
+  {
+    "id": 31,
+    "name": "機車說書人Hank",
+    "avatar": "images/騎車說書人Hank.png",
+    "category": "摩托車",
+    "totalFans": "2.95萬",
+    "posts": [
+        "images/posts/機車說書人Hank1.jpg",
+        "images/posts/機車說書人Hank2.jpg",
+        "images/posts/機車說書人Hank3.jpg"
+    ],
+    "keywords": ["機車", "重機", "歷史", "故事", "交通", "車輛", "騎車", "介紹", "檔車", "速克達", "賽車", "MotoGP", "F1", "車手", "傳奇", "經典", "品牌", "Honda", "Yamaha", "Suzuki", "Kawasaki", "Ducati", "BMW", "Harley", "改裝", "維修", "保養", "知識", "科普", "法規", "路權", "安全", "防衛駕駛", "裝備", "安全帽", "防摔衣", "手套", "車靴", "試駕", "評測", "開箱", "跑山", "環島", "旅遊", "摩旅", "Vlog", "社群", "車友", "聚會", "文化"],
+    "link": "www.youtube.com/@MotoStoryteller",
+    "platforms": [{ "type": "yt", "count": "2.95萬" }],
+    "metrics": { "engagement": "4.3%", "viewRate": "21.5%", "growth": "4.6%" }
+  },
+  {
+    "id": 33,
+    "name": "Taiwan Jimyen Travel",
+    "avatar": "images/Taiwan Jimyen Travel.png",
+    "category": "旅遊",
+    "totalFans": "4.54萬",
+    "posts": [
+        "images/posts/Taiwan Jimyen Travel1.jpg",
+        "images/posts/Taiwan Jimyen Travel2.jpg",
+        "images/posts/Taiwan Jimyen Travel3.jpg"
+    ],
+    "keywords": ["台灣", "步道", "登山", "健行", "風景", "自然", "空拍", "戶外", "百岳", "小百岳", "古道", "秘境", "瀑布", "溪流", "森林", "神木", "生態", "植物", "動物", "攝影", "紀錄", "4K", "HDR", "高畫質", "療癒", "放鬆", "ASMR", "白噪音", "旅遊", "景點", "推薦", "行程", "攻略", "交通", "地圖", "GPX", "裝備", "教學", "安全", "天氣", "季節", "賞花", "楓葉", "雪景", "日出", "夕陽", "雲海", "縮時", "Vlog", "Cinematic"],
+    "link": "https://youtube.com/@jimyen",
+    "platforms": [{ "type": "yt", "count": "4.54萬" }],
+    "metrics": { "engagement": "2.6%", "viewRate": "12.8%", "growth": "1.7%" }
+  },
+  {
+    "id": 34,
+    "name": "樂樂yueh channel",
+    "avatar": "images/樂樂yueh channel.png",
+    "category": "美妝",
+    "totalFans": "3.06萬",
+    "posts": [
+        "images/posts/樂樂yueh channel1.jpg",
+        "images/posts/樂樂yueh channel2.jpg",
+        "images/posts/樂樂yueh channel3.jpg"
+    ],
+    "keywords": ["美妝", "穿搭", "保養", "時尚", "韓系", "開箱", "變美", "生活", "化妝", "教學", "底妝", "眼妝", "唇膏", "試色", "評測", "推薦", "愛用", "雷品", "好物", "購物", "Haul", "淘寶", "網拍", "服飾", "飾品", "包包", "鞋子", "風格", "日系", "歐美", "髮型", "髮色", "染髮", "護髮", "美甲", "醫美", "減肥", "瘦身", "飲食", "運動", "Vlog", "日常", "旅遊", "美食", "咖啡廳", "打卡", "拍照", "修圖", "自信", "成長"],
+    "link": "https://www.youtube.com/@yueh.07",
+    "platforms": [{ "type": "yt", "count": "3.06萬" }],
+    "metrics": { "engagement": "4.1%", "viewRate": "19.8%", "growth": "4.0%" }
+  },
+  {
+    "id": 35,
+    "name": "阿臻",
+    "avatar": "images/阿臻.png",
+    "category": "美妝",
+    "totalFans": "1.89萬",
+    "posts": [
+        "images/posts/阿臻1.jpg",
+        "images/posts/阿臻2.jpg",
+        "images/posts/阿臻3.jpg"
+    ],
+    "keywords": ["化妝", "實測", "保養", "彩妝", "產品推薦", "技巧", "美妝", "時尚", "底妝", "粉底", "遮瑕", "持妝", "控油", "保濕", "眼影", "眼線", "睫毛膏", "腮紅", "修容", "打亮", "刷具", "工具", "清潔", "卸妝", "洗臉", "面膜", "精華液", "乳液", "防曬", "抗老", "美白", "痘痘", "粉刺", "毛孔", "敏感肌", "乾肌", "油肌", "混合肌", "開箱", "新品", "專櫃", "開架", "平價", "CP值", "Vlog", "日常", "聊天", "分享", "心得", "真心話"],
+    "link": "https://www.youtube.com/@hicosmosss",
+    "platforms": [{ "type": "yt", "count": "1.89萬" }],
+    "metrics": { "engagement": "3.4%", "viewRate": "16.2%", "growth": "2.5%" }
+  },
+  {
+    "id": 36,
+    "name": "棒球 ACtion",
+    "avatar": "images/棒球 ACtion.png",
+    "category": "運動",
+    "totalFans": "2.64萬",
+    "posts": [
+        "images/posts/棒球 ACtion1.jpg",
+        "images/posts/棒球 ACtion2.jpg",
+        "images/posts/棒球 ACtion3.jpg"
+    ],
+    "keywords": ["棒球", "職棒", "分析", "體育", "賽事", "球員", "運動", "講解", "MLB", "CPBL", "中華職棒", "大聯盟", "日職", "NPB", "韓職", "KBO", "經典賽", "WBC", "奧運", "12強", "選秀", "交易", "合約", "薪水", "數據", "紀錄", "戰術", "投球", "打擊", "守備", "跑壘", "裁判", "規則", "歷史", "傳奇", "故事", "新聞", "時事", "評論", "預測", "運彩", "啦啦隊", "應援", "球場", "裝備", "手套", "球棒", "釘鞋", "訓練", "健身"],
+    "link": "https://www.youtube.com/@AC_baseball",
+    "platforms": [{ "type": "yt", "count": "2.64萬" }],
+    "metrics": { "engagement": "2.9%", "viewRate": "14.5%", "growth": "2.0%" }
+  },
+  {
+    "id": 37,
+    "name": "16根羽毛new",
+    "avatar": "images/16根羽毛new.png",
+    "category": "運動",
+    "totalFans": "4.51萬",
+    "posts": [
+        "images/posts/16根羽毛new1.jpg",
+        "images/posts/16根羽毛new2.jpg",
+        "images/posts/16根羽毛new3.jpg"
+    ],
+    "keywords": ["羽球", "教學", "比賽", "技巧", "運動", "體育", "健身", "訓練", "球拍", "開箱", "評測", "穿線", "握把布", "羽球鞋", "裝備", "規則", "戰術", "雙打", "單打", "混雙", "發球", "殺球", "切球", "挑球", "平抽", "防守", "步法", "移位", "體能", "核心", "暖身", "收操", "運動傷害", "防護", "教練", "課程", "社團", "球隊", "球友", "交流", "賽事", "奧運", "世錦賽", "公開賽", "選手", "戴資穎", "周天成", "李洋", "王齊麟", "精華"],
+    "link": "https://www.youtube.com/@16new-tl9fd",
+    "platforms": [{ "type": "yt", "count": "4.51萬" }],
+    "metrics": { "engagement": "3.7%", "viewRate": "18.3%", "growth": "3.2%" }
+  },
+  {
+    "id": 38,
+    "name": "喜天Comedy King",
+    "avatar": "images/喜天Comedy King.png",
+    "category": "3C",
+    "totalFans": "2.9萬",
+    "posts": [
+        "images/posts/喜天Comedy King1.jpg",
+        "images/posts/喜天Comedy King2.jpg",
+        "images/posts/喜天Comedy King3.jpg"
+    ],
+    "keywords": ["3C", "搞笑", "手機", "評測", "科技", "開箱", "娛樂", "蘋果", "iPhone", "Samsung", "Android", "Pixel", "OPPO", "Vivo", "小米", "紅米", "Realme", "Asus", "Sony", "規格", "比較", "相機", "拍照", "錄影", "續航", "電池", "充電", "螢幕", "效能", "跑分", "遊戲", "散熱", "外觀", "設計", "手感", "系統", "iOS", "OneUI", "配件", "保護殼", "保護貼", "耳機", "手錶", "平板", "筆電", "幽默", "短劇", "模仿", "時事", "迷因"],
+    "link": "https://www.youtube.com/@eric062916",
+    "platforms": [{ "type": "yt", "count": "2.9萬" }],
+    "metrics": { "engagement": "4.6%", "viewRate": "23.5%", "growth": "5.6%" }
+  },
+  {
+    "id": 39,
+    "name": "電Jim領域 Jim's Tech World",
+    "avatar": "images/電Jim領域 Jim's Tech World.png",
+    "category": "3C",
+    "totalFans": "3.04萬",
+    "posts": [
+        "images/posts/電Jim1.png",
+        "images/posts/電Jim2.png",
+        "images/posts/電Jim3.png"
+    ],
+    "keywords": ["電腦", "組裝", "硬體", "科技", "3C", "開箱", "遊戲", "設備", "PC", "DIY", "CPU", "處理器", "GPU", "顯示卡", "主機板", "RAM", "記憶體", "SSD", "硬碟", "Power", "電源供應器", "機殼", "散熱器", "水冷", "風冷", "風扇", "螢幕", "鍵盤", "滑鼠", "耳機", "麥克風", "實況", "直播", "評測", "跑分", "FPS", "效能", "優化", "超頻", "除錯", "維修", "軟體", "Windows", "驅動", "新聞", "趨勢", "Intel", "AMD", "Nvidia", "教學"],
+    "link": "https://www.youtube.com/@JimsTechWorld",
+    "platforms": [{ "type": "yt", "count": "3.04萬" }],
+    "metrics": { "engagement": "3.0%", "viewRate": "15.8%", "growth": "2.4%" }
+  },
+  {
+    "id": 40,
+    "name": "JG Game",
+    "avatar": "images/JG Game.png",
+    "category": "3C",
+    "totalFans": "5.32萬",
+    "posts": [
+        "images/posts/JG Game1.png",
+        "images/posts/JG Game2.png",
+        "images/posts/JG Game3.jpg"
+    ],
+    "keywords": ["遊戲", "評論", "電玩", "主機", "PS5", "任天堂", "分析", "娛樂", "Switch", "Xbox", "Steam", "PC", "3A大作", "獨立遊戲", "手遊", "攻略", "劇情", "解析", "彩蛋", "世界觀", "角色", "玩法", "機制", "設計", "開發", "新聞", "發售", "展覽", "E3", "TGA", "實況", "直播", "精華", "搞笑", "吐槽", "懷舊", "經典", "重製", "系列", "薩爾達", "瑪利歐", "寶可夢", "最終幻想", "魔物獵人", "惡靈古堡", "刺客教條", "戰神", "魂系", "艾爾登法環", "心得"],
+    "link": "https://www.youtube.com/@jggame",
+    "platforms": [{ "type": "yt", "count": "5.32萬" }],
+    "metrics": { "engagement": "4.4%", "viewRate": "21.2%", "growth": "4.8%" }
+  },
+  {
+    "id": 41,
+    "name": "安妮與陳 攝影小夫妻日常",
+    "avatar": "images/安妮與陳 攝影小夫妻日常.png",
+    "category": "夫妻日常",
+    "totalFans": "5.04萬",
+    "posts": [
+        "images/posts/安妮與陳 攝影小夫妻日常1.png",
+        "images/posts/安妮與陳 攝影小夫妻日常2.png",
+        "images/posts/安妮與陳 攝影小夫妻日常3.jpg"
+    ],
+    "keywords": ["夫妻", "情侶", "攝影", "旅遊", "婚紗", "生活", "日常", "Vlog", "結婚", "求婚", "婚禮", "備婚", "家庭", "相處", "溝通", "吵架", "和好", "甜蜜", "放閃", "慶祝", "紀念日", "生日", "禮物", "驚喜", "約會", "景點", "美食", "住宿", "開箱", "好物", "家電", "傢俱", "裝潢", "購屋", "理財", "存款", "工作", "接案", "自由工作者", "創作", "拍照", "教學", "技巧", "風格", "調色", "器材", "相機", "鏡頭", "旅行", "紀錄"],
+    "link": "https://www.youtube.com/@annie_and_chen",
+    "platforms": [{ "type": "yt", "count": "5.04萬" }],
+    "metrics": { "engagement": "5.3%", "viewRate": "27.5%", "growth": "6.1%" }
+  },
+  {
+    "id": 42,
+    "name": "林嫺hsien",
+    "avatar": "images/林嫺hsien.png",
+    "category": "日常",
+    "totalFans": "1.66萬",
+    "posts": [
+        "images/posts/林嫺hsien1.png",
+        "images/posts/林嫺hsien2.png",
+        "images/posts/林嫺hsien3.jpg"
+    ],
+    "keywords": ["日常", "穿搭", "韓系", "生活", "Vlog", "質感", "咖啡廳", "旅遊", "美妝", "保養", "時尚", "風格", "OOTD", "Lookbook", "購物", "Haul", "網拍", "淘寶", "蝦皮", "飾品", "包包", "鞋子", "探店", "美食", "甜點", "下午茶", "打卡", "拍照", "修圖", "濾鏡", "IG", "經營", "自媒體", "YouTuber", "工作", "兼職", "學習", "成長", "心情", "聊天", "Q&A", "儀式感", "佈置", "房間", "租屋", "好物", "推薦", "愛用", "雷品", "分享"],
+    "link": "https://www.youtube.com/@Linhsienhsien",
+    "platforms": [{ "type": "yt", "count": "1.66萬" }],
+    "metrics": { "engagement": "3.5%", "viewRate": "17.6%", "growth": "2.7%" }
+  },
+  {
+    "id": 43,
+    "name": "yuma",
+    "avatar": "images/yuma.png",
+    "category": "旅遊",
+    "totalFans": "5.3萬",
+    "posts": [
+        "images/posts/yuma1.png",
+        "images/posts/yuma2.jpg",
+        "images/posts/yuma3.png"
+    ],
+    "keywords": ["日本", "生活", "夫妻", "異國", "旅遊", "Vlog", "文化", "日常", "婚姻", "情侶", "台日", "混血", "家庭", "主婦", "料理", "便當", "食譜", "美食", "超市", "便利商店", "開箱", "購物", "藥妝", "必買", "景點", "觀光", "東京", "大阪", "京都", "鄉下", "租屋", "買房", "搬家", "裝潢", "日語", "教學", "學習", "習慣", "差異", "節日", "傳統", "體驗", "和服", "溫泉", "祭典", "櫻花", "楓葉", "雪景", "回台灣", "隔離"],
+    "link": "https://www.youtube.com/@yuma.mydailylife",
+    "platforms": [{ "type": "yt", "count": "5.3萬" }],
+    "metrics": { "engagement": "4.7%", "viewRate": "24.5%", "growth": "5.8%" }
+  },
+  {
+    "id": 44,
+    "name": "白鴿運動天地",
+    "avatar": "images/白鴿運動天地.png",
+    "category": "運動",
+    "totalFans": "4.12萬",
+    "posts": [
+        "images/posts/白鴿運動天地1.jpg",
+        "images/posts/白鴿運動天地2.jpg",
+        "images/posts/白鴿運動天地3.jpg"
+    ],
+    "keywords": ["運動", "跑步", "田徑", "賽事", "訓練", "健身", "體育", "健康", "馬拉松", "路跑", "短跑", "長跑", "接力", "跳遠", "跳高", "跨欄", "標槍", "鐵餅", "鉛球", "奧運", "亞運", "世大運", "全運會", "全中運", "選手", "訪談", "故事", "紀錄片", "教學", "技巧", "姿勢", "肌力", "體能", "核心", "爆發力", "速度", "耐力", "恢復", "運動傷害", "物理治療", "營養", "飲食", "裝備", "跑鞋", "釘鞋", "服飾", "評測", "開箱", "推廣", "熱血"],
+    "link": "https://www.youtube.com/@白鴿運動天地",
+    "platforms": [{ "type": "yt", "count": "4.12萬" }],
+    "metrics": { "engagement": "2.8%", "viewRate": "14.8%", "growth": "1.4%" }
+  },
+  {
+    "id": 45,
+    "name": "Nothing to do 沒事找事做",
+    "avatar": "images/Nothing to do 沒事找事做.png",
+    "category": "日常",
+    "totalFans": "1.63萬","posts": [
+        "images/posts/Nothing to do 沒事找事做1.jpg",
+        "images/posts/Nothing to do 沒事找事做2.jpg",
+        "images/posts/Nothing to do 沒事找事做3.jpg"
+    ],
+    "keywords": ["手作", "實驗", "搞笑", "無厘頭", "創意", "挑戰", "日常", "DIY", "發明", "改造", "修繕", "廢物利用", "環保", "工具", "機械", "電子", "程式", "3D列印", "雷射切割", "木工", "金工", "焊接", "組裝", "測試", "失敗", "成功", "過程", "教學", "科普", "原理", "知識", "娛樂", "幽默", "短片", "Vlog", "生活", "開箱", "淘寶", "蝦皮", "玩具", "遊戲", "整人", "惡搞", "朋友", "互動", "工作室", "專案", "夢想", "熱血", "分享"],
+    "link": "https://www.youtube.com/@nothingtodo",
+    "platforms": [{ "type": "yt", "count": "1.63萬" }],
+    "metrics": { "engagement": "3.1%", "viewRate": "15.6%", "growth": "2.3%" }
+  }
+  
+]

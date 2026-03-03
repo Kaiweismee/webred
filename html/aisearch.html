@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 智能媒合 - 網紅潛力發掘</title>
+    <link rel="stylesheet" href="../css/aisearch.css"> 
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+   <aside class="sidebar">
+    <div class="logo-section">
+        <div class="custom-logo">
+            <div class="shape s1"></div>
+            <div class="shape s2"></div>
+        </div>
+        <a href="../index.html" class="brand-title">網紅潛力發掘</a>
+    </div>
+    
+    <nav class="side-menu">
+        <a href="aisearch.html" class="menu-item active"><i class="fa-solid fa-wand-sparkles"></i> AI 找網紅</a>
+        <a href="history.html" class="menu-item"><i class="fa-solid fa-magnifying-glass-chart"></i>歷史紀錄</a>
+        <a href="fav.html" class="menu-item"><i class="fa-solid fa-handshake"></i>我的最愛</a>
+    </nav>
+</aside>
+
+<main class="container">
+     <header class="top-bar">
+            <div class="top-actions">
+                
+             
+                
+                <div class="lang-select">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>繁體中文</span>
+                    <i class="fa-solid fa-chevron-down mini-arrow"></i>
+                </div>
+
+                <div class="user-profile">
+                    <div class="user-menu-container">
+    <div id="current-user-avatar" class="avatar"></div>
+    
+    <div class="user-dropdown">
+        <a href="profile.html" class="dropdown-item">
+            <i class="fa-regular fa-user"></i> 個人資料設定
+        </a>
+        
+        <div class="dropdown-divider"></div>
+        
+        <a href="javascript:void(0)" onclick="handleLogout()" class="menu-item">
+    <i class="fa-solid fa-right-from-bracket" ></i> 登出系統
+</a>
+    </div>
+</div>
+                </div>
+            </div>
+        </header>
+
+    <section class="ai-input-section">
+        <div class="ai-card">
+            <div class="ai-header">
+                <h2><i class="fa-solid fa-robot fa-bounce"></i> AI 智能網紅媒合</h2>
+                <p>輸入您的產品資訊，讓 AI 演算法為您精準匹配最適合的推廣人選</p>
+            </div>
+
+            <form id="ai-matching-form" onsubmit="handleAISubmit(event)">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>產品名稱 <span class="req">*</span></label>
+                        <input type="text" id="ai-product-name" placeholder="例如：超輕量機能跑鞋" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>想要風格 <span class="req">*</span></label>
+                        <div class="style-tag-input" id="style-tag-container">
+                            <input type="text" id="ai-style-input" placeholder="例如：陽光、專業、搞笑..." required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label>產品介紹 / 推廣重點 <span class="req">*</span></label>
+                    <textarea id="ai-product-desc" rows="4" placeholder="請描述產品特色、目標受眾（TA）以及希望網紅如何呈現..." required></textarea>
+                </div>
+
+                <div class="ai-btn-area">
+                    <button type="submit" class="btn-ai-submit" id="btn-start-ai">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> 開始 AI 分析媒合
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <div id="ai-results-wrapper" style="display: none;">
+        <div class="results-header">
+            <span class="result-count" id="ai-result-count">AI 推薦結果：計算中...</span>
+        </div>
+
+        <section class="results-list" id="influencer-container">
+            </section>
+
+
+</main>
+
+<script src="../js/script.js"></script>
+<script src="../js/aisearch.js"></script>
+<script src="../js/auth.js"></script>
+<script>
+        checkAuth(); 
+    </script>
+</html>

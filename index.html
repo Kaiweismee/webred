@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>網紅潛力發掘公司</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/search.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+   <aside class="sidebar">
+    <div class="logo-section active">
+        <div class="custom-logo">
+            <div class="shape s1"></div>
+            <div class="shape s2"></div>
+        </div>
+        <a href="index.html" class="brand-title">網紅潛力發掘</a>
+    </div>
+    
+    <nav class="side-menu">
+        <a href="html/aisearch.html" class="menu-item">
+    <i class="fa-solid fa-wand-sparkles"></i> AI 找網紅
+</a>
+ <a href="html/history.html" class="menu-item">
+    <i class="fa-solid fa-magnifying-glass-chart"></i>歷史紀錄
+</a>
+ <a href="html/fav.html" class="menu-item">
+    <i class="fa-solid fa-handshake"></i>我的最愛
+</a>
+       
+    </nav>
+</aside>
+
+    <main class="container">
+        <header class="top-bar">
+            <div class="top-actions">
+                
+               
+                
+                <div class="lang-select">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>繁體中文</span>
+                    <i class="fa-solid fa-chevron-down mini-arrow"></i>
+                </div>
+
+                <div class="user-profile">
+                    <div class="user-menu-container">
+    <div id="current-user-avatar" class="avatar"></div>
+    
+    <div class="user-dropdown">
+        <a href="html/profile.html" class="dropdown-item">
+            <i class="fa-regular fa-user"></i> 個人資料設定
+        </a>
+        
+        <div class="dropdown-divider"></div>
+        
+        <a href="javascript:void(0)" onclick="handleLogout()" class="menu-item">
+    <i class="fa-solid fa-right-from-bracket" ></i> 登出系統
+</a>
+    </div>
+</div>
+                </div>
+            </div>
+        </header>
+
+       <section class="search-hero">
+    <div class="search-wrapper">
+        
+        <div class="search-input-group">
+            <div class="platform-filter youtube-style">
+                <i class="fa-brands fa-youtube"></i> 
+                <span>YouTube</span> 
+                <i class="fa-solid fa-chevron-down mini-arrow"></i>
+            </div>
+            
+            <input type="text" id="searchInput" placeholder="輸入關鍵字和網紅名稱">
+            
+            
+            <button class="btn-search" id="searchBtn">搜尋</button>
+        </div>
+
+        <div class="filter-toolbar">
+            <div class="filter-buttons">
+                <div class="dropdown-wrapper">
+                    <button class="filter-btn" id="categoryBtn">
+                        <span id="categoryBtnText">類型</span> 
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="dropdown-menu" id="categoryDropdown">
+                        <div class="dropdown-item" data-value="all">全部類型</div>
+                        </div>
+                </div>
+
+               <div class="dropdown-wrapper">
+    <div class="dropdown-wrapper">
+    <button class="filter-btn" id="fansBtn">
+        <span id="fansBtnText">追蹤數</span> 
+        <i class="fa-solid fa-chevron-down"></i>
+    </button>
+    <div class="dropdown-menu" id="fansDropdown">
+        <div class="dropdown-item" data-sort="default">預設排序</div>
+        <div class="dropdown-item" data-sort="fans-desc">由高到低</div>
+        <div class="dropdown-item" data-sort="fans-asc">由低到高</div>
+    </div>
+</div>
+
+<div class="dropdown-wrapper">
+    <button class="filter-btn" id="engageBtn">
+        <span id="engageBtnText">互動率</span> 
+        <i class="fa-solid fa-chevron-down"></i>
+    </button>
+    <div class="dropdown-menu" id="engageDropdown">
+        <div class="dropdown-item" data-sort="default">預設排序</div>
+        <div class="dropdown-item" data-sort="engage-desc">由高到低</div>
+        <div class="dropdown-item" data-sort="engage-asc">由低到高</div>
+    </div>
+</div>
+</div>
+            </div>
+            
+            <div class="ai-toggle-wrapper">
+                <label class="toggle-switch">
+                    <input type="checkbox">
+                </label>
+            </div>
+        </div>
+    </div>
+</section>
+</section>
+<div class="results-header">
+    <span class="result-count">共 10,000+ 筆</span>
+    <div class="view-options">
+        
+    </div>
+</div>
+
+<section class="results-list" id="influencer-container">
+    </section>
+
+<script src="js/script.js"></script>
+<script src="js/history.js"></script>
+<script src="js/auth.js"></script>
+<script>
+        checkAuth(); 
+    </script>
+    </main>
+
+</body>
+</html>

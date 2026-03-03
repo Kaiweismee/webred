@@ -1,0 +1,275 @@
+/* =========================================
+   個人資料設定頁面 (Profile Page)
+   ========================================= */
+
+.profile-wrapper {
+    max-width: 900px;
+    margin: 0 auto 50px;
+}
+
+.page-title {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-bottom: 30px;
+}
+
+/* 白色卡片容器 */
+.profile-card {
+    background: var(--bg-white);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border-light);
+}
+
+/* 表單間距 */
+.form-group {
+    margin-bottom: 25px;
+}
+
+/* 標籤樣式 */
+.form-group label {
+    display: block;
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+/* 必填星號 */
+.form-group label.required::after {
+    content: '*';
+    color: #ef4444;
+    margin-left: 4px;
+}
+
+/* 輸入框樣式 (長方形圓角，比較像截圖) */
+.form-input, .form-select {
+    width: 100%;
+    height: 48px;
+    padding: 0 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 15px;
+    color: var(--text-main);
+    outline: none;
+    transition: all 0.2s;
+    background: #fff;
+}
+
+.form-input:focus, .form-select:focus {
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* 信箱欄位 (包含已驗證標籤) */
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-wrapper.disabled input {
+    background-color: #f9fafb;
+    color: #6b7280;
+    cursor: not-allowed;
+}
+
+.verified-badge {
+    position: absolute;
+    right: 100px; /* 根據更改連結位置調整 */
+    background: #dcfce7;
+    color: #166534;
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    border: 1px solid #bbf7d0;
+}
+
+.change-link {
+    position: absolute;
+    right: 15px;
+    font-size: 14px;
+    color: var(--primary-blue);
+    text-decoration: none;
+}
+
+/* 社群帳號連結區 */
+.social-connect-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.social-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--text-main);
+    width: 50%;
+}
+
+.social-item i {
+    font-size: 20px;
+}
+.social-item.fb i { color: #1877F2; }
+.social-item.google i { color: #DB4437; }
+
+.status {
+    margin-left: auto;
+    font-size: 13px;
+    cursor: pointer;
+}
+.status.unlinked { color: var(--primary-blue); }
+.status.linked { color: #6b7280; }
+
+/* 組合輸入框 (通訊軟體) */
+.input-group-row {
+    display: flex;
+    gap: 10px;
+}
+
+.add-more-link {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 13px;
+    color: var(--primary-blue);
+    text-decoration: none;
+}
+
+/* 底部按鈕 */
+.form-footer {
+    display: flex;
+    justify-content: flex-end; /* 靠右對齊 */
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #f1f5f9;
+}
+
+.btn-save {
+    background: var(--primary-dark-blue); /* 深藍色 */
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-save:hover {
+    background: var(--primary-blue);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+/* --- 社群帳號綁定區塊樣式 --- */
+
+/* 1. 表單區塊的外距，與其他區塊保持一致 */
+.form-section {
+    margin-bottom: 24px;
+}
+
+/* 2. 標題樣式 */
+.form-label {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1e293b; /* 深灰色 */
+    margin-bottom: 16px;
+    display: block;
+}
+
+/* 3. 兩個卡片的容器：使用 Flexbox 並排 */
+.social-connect-row {
+    display: flex;
+    gap: 16px; /* 卡片之間的間距 */
+    flex-wrap: wrap; /* 在小螢幕上允許換行 */
+}
+
+/* 4. 單個社群卡片的樣式 */
+.social-item {
+    flex: 1; /* 讓兩個卡片平分寬度 */
+    min-width: 250px; /* 設定最小寬度，避免太擠 */
+    display: flex;
+    align-items: center;
+    padding: 16px 20px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0; /* 淺灰色邊框 */
+    border-radius: 12px; /* 圓角 */
+    transition: all 0.2s ease-in-out; /* 平滑的過渡效果 */
+    cursor: pointer; /* 讓滑鼠游標變成手指 */
+}
+
+/* 滑鼠懸停時的效果 */
+.social-item:hover {
+    border-color: #3b82f6; /* 邊框變藍色 (使用你的主題色) */
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.1); /* 增加柔和的藍色陰影 */
+    transform: translateY(-2px); /* 輕微上浮 */
+}
+
+/* 5. 圖示樣式 */
+.social-item i {
+    font-size: 28px;
+    margin-right: 15px;
+}
+
+/* Facebook 圖示顏色 */
+.social-item.fb i {
+    color: #1877f2;
+}
+
+/* Google 圖示顏色 (使用漸層字做成品牌色效果) */
+.social-item.google i {
+    background: linear-gradient(135deg, #ea4335, #fbbc05, #34a853, #4285f4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    /* 如果不支援漸層文字，提供一個備用色 */
+    /* color: #db4437; */ 
+}
+
+/* 6. 名稱樣式 (Facebook, Google) */
+.social-item > span:first-of-type {
+    font-size: 16px;
+    font-weight: 600;
+    color: #334155;
+    flex-grow: 1; /* 佔據中間的空間，把狀態推到最右邊 */
+}
+
+/* 7. 狀態文字的共用樣式 */
+.status {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* 「未綁定」狀態的樣式 */
+.status.unlinked {
+    color: #3b82f6; /* 藍色 */
+}
+
+/* 「已綁定」狀態的樣式 */
+.status.linked {
+    color: #64748b; /* 灰色 */
+    display: flex;
+    align-items: center;
+}
+
+/* 「已綁定」前面的勾勾圖示 */
+.status.linked i {
+    font-size: 16px;
+    color: #10b981; /* 綠色 */
+    margin-right: 6px;
+    margin-left: 0; /* 重置前面設定的 margin */
+    background: none; /* 重置 Google 圖示的漸層背景 */
+    -webkit-text-fill-color: #10b981; /* 重置文字填充色 */
+}
+
+/* 滑鼠懸停在「已綁定」上時，提示解除綁定 */
+.social-item:hover .status.linked {
+    color: #ef4444; /* 變成紅色 */
+    text-decoration: underline;
+}
+.social-item:hover .status.linked i {
+    display: none; /* 隱藏勾勾 */
+}

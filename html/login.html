@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登入 - 網紅潛力發掘</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/auth.css">
+</head>
+<body class="auth-body">
+
+    <div class="auth-container">
+        <div class="auth-logo">
+            <div class="custom-logo">
+                <div class="shape s1"></div>
+                <div class="shape s2"></div>
+            </div>
+            <span class="brand-title">網紅潛力發掘</span>
+        </div>
+
+        <div class="auth-header">
+            <h2>歡迎回來</h2>
+            <p>請輸入您的帳號密碼以繼續使用</p>
+        </div>
+
+        <div id="error-box" class="error-message"></div>
+
+        <form class="auth-form" onsubmit="handleLogin(event)">
+            <div class="input-group">
+                <input type="email" id="login-email" class="auth-input" placeholder="請輸入 Email" required>
+                <i class="fa-regular fa-envelope input-icon"></i>
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="login-password" class="auth-input" placeholder="請輸入密碼" required>
+                <i class="fa-solid fa-lock input-icon"></i>
+            </div>
+
+            <div style="text-align: right; margin-top: -10px;">
+                <a href="#" class="auth-link" style="font-size: 14px;">忘記密碼？</a>
+            </div>
+
+            <button type="submit" class="btn-auth-submit">立即登入</button>
+        </form>
+
+        <div class="auth-footer">
+            還沒有帳號嗎？ <a href="register.html" class="auth-link">免費註冊</a>
+        </div>
+    </div>
+
+    <script src="../js/auth.js"></script>
+</body>
+</html>
